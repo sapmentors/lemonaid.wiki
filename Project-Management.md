@@ -26,6 +26,6 @@ Zube synchronizes:
 
 
 ##Lemonaid board
-The Lemonaid scrum board can be accessed at [https://zube.io/boards/56905019/kanban](https://zube.io/boards/56905019/kanban), and you simply login using your GitHub account.
+The Lemonaid scrum board can be accessed at [https://zube.io/boards/56905019/kanban](https://zube.io/boards/56905019/kanban), and you simply login using your GitHub account. If you get a 404 Error at Zube you have to click on the project drop-down and choose **Create a new project**. From the list of repositories choose sapmentors/lemonaid. Not very intuitive. But works and does not create a new project when a project exists for the repository.
 
 Any issue created in GitHub will appear in Zune's backlog. From there, you can assign an issue to yourself, drag it to the In Progress lane, and start coding. :-)
