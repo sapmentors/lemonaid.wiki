@@ -10,7 +10,7 @@
 * An audit trail should be produced, to give insight in when what was change by whom.
 * It should be possible to import data into the database from e.g. excel 
 * It should be possible to manage data of and make a distinction between SAP Mentors and SAP Mentor Alumni
-* It should be possible to manage data of and make a distinction between SAP employee mentors, SAP mentors at partners, SAP mentors at end-users or self-employed SAP mentors)
+* It should be possible to manage data of and make a distinction between SAP employee mentors, SAP mentors at partners, SAP mentors at end-users, SAP mentors at universities or self-employed SAP mentors)
 
 ### Volume
 
@@ -23,6 +23,7 @@
 * It should be possible to grant specific access rights to particular users, identified as part of the project team
 * Every mentors has insight in their own profile and is able to manage it (read/write)
 * Every mentor should have insight in the profile of other mentors, but should not be able to change it (read)
+* It should be possible for all mentors to set visibilty of specific attributes in their own profile (readable/hidden)
 * Members of the SAP project team should have access to all mentor data (read/write/create)
 
 ### Scalability
