@@ -18,4 +18,4 @@ When we designed the application, we thought it wouldn't be a great idea to crea
 
 ### I found a bug! How now?
 
-Awesome job! We'd love to hear from you. Please submit them here, so that we can track and trace it: https://github.com/sapmentors/lemonaid/issues
+Awesome job! We'd love to hear from you. Please submit them [here](https://github.com/sapmentors/lemonaid/issues), so that we can track and trace it. 
