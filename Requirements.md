@@ -11,6 +11,9 @@
 * It should be possible to import data into the database from e.g. excel 
 * It should be possible to manage data of and make a distinction between SAP Mentors and SAP Mentor Alumni
 * It should be possible to manage data of and make a distinction between SAP employee mentors, SAP mentors at partners, SAP mentors at end-users, SAP mentors at universities or self-employed SAP mentors)
+* It should be possible to search Mentors and Alumni by Name, Number, Expertise, Region and Country
+* A Communication Channel should be integrated that allows the Mentors and Alumni to contact the Mentors Program team easily for pre-defined topics (e.g. engagements, opportunities or ideas, feedback, etc.)
+* A "Hall of Fame" should be integrated as a separate tab, where past Mentors and Alumni are listed and those that want to leave the program in the future. The profile should only contain limited data of each person.
 
 ### Volume
 
