@@ -18,6 +18,7 @@
 * NEW: Mentors should be able to define which of their profile information they want display as "public", visible for the SAP community in order to enhance their representation
 * NEW: The "Social media" placeholder should be filled: e.g. integrate Jam Mentors news, integrate Twitter feed, integrate Slack Mentor conversations.
 * NEW: Make FAQ and Help page in LemonAid two separate tabs. Differentiate access rights for public and Mentor views (details tbd after all Mentors and Alumni have updated their profiles).
+* NEW: transfer "old SCN" profile biographie over to the LemonAid Mentor profile.
 
 ### Volume
 
