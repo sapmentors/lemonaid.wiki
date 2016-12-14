@@ -13,7 +13,10 @@
 * It should be possible to manage data of and make a distinction between SAP employee mentors, SAP mentors at partners, SAP mentors at end-users, SAP mentors at universities or self-employed SAP mentors)
 * It should be possible to search Mentors and Alumni by Name, Number, Expertise, Region and Country
 * A Communication Channel should be integrated that allows the Mentors and Alumni to contact the Mentors Program team easily for pre-defined topics (e.g. engagements, opportunities or ideas, feedback, etc.)
+* With the Communication Channel in place, Mentors should be able to review their achievements and contributions in their own profile. This can be made visible to others or not, or in the form of a special contributer status. 
 * A "Hall of Fame" should be integrated as a separate tab, where past Mentors and Alumni are listed and those that want to leave the program in the future. The profile should only contain limited data of each person.
+* Mentors should be able to define which of their profile information they want display as "public", visible for the SAP community in order to enhance their representation
+* The "Social media" placeholder should be filled: e.g. integrate Jam Mentors news, integrate Twitter feed, integrate Slack Mentor conversations.
 
 ### Volume
 
