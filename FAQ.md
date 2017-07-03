@@ -23,3 +23,11 @@ When we designed the application, we thought it wouldn't be a great idea to crea
 ### I found a bug! How now?
 
 Awesome job! We'd love to hear from you. Please submit them [here](https://github.com/sapmentors/lemonaid/issues), so that we can track and trace it. 
+
+### How can I export data to Excel? (Program Team Members only)
+To download an Excel Spreadsheet containing the information contained in LemonAid you have to follow these steps:
+
+1. Login with you Program Team Member user.
+2. Navigate to the Import/Export area using the navigation area on the left.
+3. Use the checkboxes to select the data you want exported to Excel.
+4. Press the "Download"-button in the bottom right corner to start the download.
