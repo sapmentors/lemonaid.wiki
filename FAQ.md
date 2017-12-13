@@ -18,7 +18,7 @@ To get this access level one of the project admins have to add you to the Lemona
 
 ### Where can I upload my profile image?
 
-When we designed the application, we thought it wouldn't be a great idea to create yet another place where you have to upload your profile image. Instead, we decided to leverage the images that you have uploaded to other sites. Currently images connected to your email address on Gravatar are used. If you don't have a Gravatar account, we'll fall-back to your SCN profile image. And if that's not available either, we'll use Xing. This trick covers nearly 100% of the Mentor's profile images, without you having to maintain another place where you need to upload your image.
+When we designed the application, we thought it wouldn't be a great idea to create yet another place where you have to upload your profile image. Instead, we decided to leverage the images that you have uploaded to other sites. Currently images connected to your email address on [Gravatar](https://gravatar.com) are used. If you don't have a Gravatar account, we'll fall-back to your SCN profile image. And if that's not available either, we'll use Xing. This trick covers nearly 100% of the Mentor's profile images, without you having to maintain another place where you need to upload your image.
 
 ### I found a bug! How now?
 
