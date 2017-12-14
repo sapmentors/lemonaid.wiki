@@ -14,7 +14,7 @@ Ah, that shouldn't really be happening if you're an SAP Mentor. So... ehm, are y
 
 ### I'm a project team member but do not see the Change button on the SAP Mentor profile I want to edit? 
 
-To get this access level one of the project admins have to add you to the LemonaidAdmins group in the SAP Mentor SAP HANA Cloud Platform account. Please provide them your C-, D-, I-, S- or P-User you want to use. 
+To get this access level one of the project admins have to add you to the LemonaidAdmins group in the SAP Mentor SAP Cloud Platform account. Please provide them your C-, D-, I-, S- or P-User you want to use. 
 
 ### Where can I upload my profile image?
 
@@ -25,7 +25,7 @@ When we designed the application, we thought it wouldn't be a great idea to crea
 Awesome job! We'd love to hear from you. Please submit them [here](https://github.com/sapmentors/lemonaid/issues), so that we can track and trace it. 
 
 ### How can I export data to Excel? (Program Team Members only)
-To download an Excel Spreadsheet containing the information contained in LemonAid you have to follow these steps:
+To download an Excel Spreadsheet containing the information contained in SAP Mentor Finder you have to follow these steps:
 
 1. Login with you Program Team Member user.
 2. Navigate to the Import/Export area using the navigation area on the left.
