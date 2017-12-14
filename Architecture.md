@@ -6,7 +6,7 @@ After asking for feedback from the various mentors involved in the development o
 
 ### SAP Hana Cloud Platform
 
-The SAP HANA Cloud Platform is used as a foundation for the SAP Mentors Lemonaid application:
+The SAP HANA Cloud Platform is used as a foundation for the SAP Mentors Finder application:
 
 * As we noticed that the Java skillset of the involved back-end developers was better than the current HANA XS skillset, a decision was made to develop the back-end logic in Java. In the future this might change, and a move to HANA XS should be anticipated. Hence, the amount of back-end logic should be kept to a minimum.
 * The front-end logic will be developed using SAP UI5 (or Open UI5)
