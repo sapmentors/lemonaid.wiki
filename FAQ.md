@@ -6,7 +6,7 @@ You may not have logged in. You need to login before you get access to all SAP M
 
 ### I have logged in, but still can't edit my profile page and see all SAP Mentors. How come?
 
-It might be that the SAP Mentor Finder application doesn't recognise you as an SAP Mentor. SAP Mentor Finder doesn't really do much magic in area, it just compares some email addresses. In SAP Mentor Finder we can have up to 2 email addresses of each mentor on file. One of these email addresses has to correspond with the email address that is connected to your SCN ID that you login with. If your email address is not on file, it needs to be added. Please contact the SAP Mentors program team to get your record corrected.
+It might be that the SAP Mentor Finder application doesn't recognise you as an SAP Mentor. SAP Mentor Finder doesn't really do much magic in area, it just compares some email addresses. In SAP Mentor Finder we can have up to 2 email addresses of each mentor on file. One of these email addresses has to correspond with the email address that is connected to your SCN ID that you login with. You can lookup your email address in the [SAP ID Profile](https://accounts.sap.com/ui/protected/profilemanagement). If your email address is not on file, it needs to be added. Please contact the SAP Mentors program team to get your record corrected.
 
 ### I have logged in, my SCN email address is on file, but still don't have access. What's up?
 
