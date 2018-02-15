@@ -10,3 +10,7 @@ To get started with development of the web-application, please follow the steps 
 1. Right-click on the lemonaid folder and choose 'Run', 'Run As', 'Web Application'
 1. A pop-up should be launched that contains the SAP Mentor Finder application
 1. Source files of the web application are in /lemonaid/src/main/webapp
+
+## Java Web Tomcat 7 Backend
+
+1. Follow the steps of the [Quick start guide](https://github.com/SAP/cloud-espm-v2/blob/master/README.md) for the  ESPM sample application
